@@ -9,6 +9,10 @@
 * symlink to /var/www/* and point server root there (where NGINX will look to run the site bc there's a mini-tunnel there to an uneditable version of the files)
 
 
+# Adding Code
+Do not approve a pull request that you made - have someone else check over it first.
+
+
 
 
 
