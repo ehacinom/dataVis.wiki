@@ -10,8 +10,8 @@
 
 
 # Adding Code
-Do not approve a pull request that you made - have someone else check over it first.
-When making a new branch to solve an issue, call it "ticket-#" where # is the number associated with the issue in the project.   Ex. Get one data vis working / #5 opened by Monica
+* Do not approve a pull request that you made - have someone else check over it first.
+* When making a new branch to solve an issue, call it "ticket-#" where # is the number associated with the issue in the project.   Ex. Get one data vis working / #5 opened by Monica
 
 
 
