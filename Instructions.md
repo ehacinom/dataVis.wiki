@@ -1,3 +1,5 @@
+See Employee Handbook doc for more instructions
+
 # Managing Webapp + Website files
 1. SSH into AWS server
 2. run nginx -t to find nginx config file = webserver = thing that sets up server
