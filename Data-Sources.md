@@ -2,6 +2,9 @@
 * Substance Abuse and Mental Health Services Administration - all data: https://www.samhsa.gov/data/all-reports
 * Center for Disease Control - all data: https://www.cdc.gov/DataStatistics/
 
+# **Good Tutorials That Someone Has Tested**
+* D3 bar graph tutorial: https://www.digitalocean.com/community/tutorials/getting-started-with-data-visualization-using-javascript-and-the-d3-library
+
 
 # **Data Visualization Examples or Inspiration:**
 * Highlight-able data points: https://threejs.org/examples/#webgl_interactive_cubes
