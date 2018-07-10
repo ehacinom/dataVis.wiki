@@ -4,6 +4,7 @@
 
 # **Good Tutorials That Someone Has Tested**
 * D3 bar graph tutorial: https://www.digitalocean.com/community/tutorials/getting-started-with-data-visualization-using-javascript-and-the-d3-library
+ * note: haven't gotten colors of bars + hover color working thru CSS, but `.attr("stroke", "blue")` on the rect worked, haven't gotten hover coloring working
 
 
 # **Data Visualization Examples or Inspiration:**
