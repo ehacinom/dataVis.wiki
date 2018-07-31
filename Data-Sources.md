@@ -7,6 +7,7 @@
 * D3 bar graph tutorial -sasano: https://www.digitalocean.com/community/tutorials/getting-started-with-data-visualization-using-javascript-and-the-d3-library
  * note: haven't gotten colors of bars + hover color working thru CSS, but `.attr("stroke", "blue")` on the rect worked, haven't gotten hover coloring working 
 * D3 Scatter Plot from CSV code -sasano: http://bl.ocks.org/jfreels/6816504
+* Gravitational cluster plot -sasano: https://bl.ocks.org/mbostock/1747543
 
 # **Data Visualization Examples or Inspiration:**
 * Highlight-able data points: https://threejs.org/examples/#webgl_interactive_cubes
